@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crown Mart BD – Mobile Price Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="40" height="40">
+    <div>
+      <h1>Crown<span>Mart</span> BD</h1>
+      <p>MOBILE PRICES &amp; SPECS</p>
+    </div>
+  </header>
+
+  <form id="search-form">
+    <label for="search-input">Search phones in Bangladesh</label>
+    <div class="search-row">
+      <input id="search-input" type="search" placeholder="e.g. Samsung A56, iPhone 16" autocomplete="off" maxlength="120">
+      <button type="submit">Search</button>
+    </div>
+  </form>
+  <div id="recent" class="recent" hidden>
+    <span>Recent:</span>
+    <span id="recent-list"></span>
+  </div>
+
+  <nav class="quick-links" aria-label="Quick links">
+    <a href="https://crownmartbd.com/mobiles/" target="_blank" rel="noopener">All Mobiles</a>
+    <a href="https://crownmartbd.com/compare/" target="_blank" rel="noopener">Compare</a>
+    <a href="https://crownmartbd.com/category/mobile-news/" target="_blank" rel="noopener">Mobile News</a>
+    <a href="https://crownmartbd.com/category/buying-guides/" target="_blank" rel="noopener">Buying Guides</a>
+  </nav>
+
+  <section>
+    <h2>Choose your budget</h2>
+    <div class="chips">
+      <a href="https://crownmartbd.com/price/under-10000/" target="_blank" rel="noopener">Under ৳10,000</a>
+      <a href="https://crownmartbd.com/price/10000-to-20000/" target="_blank" rel="noopener">৳10K–৳20K</a>
+      <a href="https://crownmartbd.com/price/20000-to-30000/" target="_blank" rel="noopener">৳20K–৳30K</a>
+      <a href="https://crownmartbd.com/price/30000-to-50000/" target="_blank" rel="noopener">৳30K–৳50K</a>
+      <a href="https://crownmartbd.com/price/50000-to-80000/" target="_blank" rel="noopener">৳50K–৳80K</a>
+      <a href="https://crownmartbd.com/price/80000-to-120000/" target="_blank" rel="noopener">৳80K–৳1.2 Lakh</a>
+      <a href="https://crownmartbd.com/price/above-120000/" target="_blank" rel="noopener">Above ৳1.2 Lakh</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Popular brands</h2>
+    <div class="chips brands">
+      <a href="https://crownmartbd.com/brands/samsung/" target="_blank" rel="noopener">Samsung</a>
+      <a href="https://crownmartbd.com/brands/apple/" target="_blank" rel="noopener">Apple</a>
+      <a href="https://crownmartbd.com/brands/xiaomi/" target="_blank" rel="noopener">Xiaomi</a>
+      <a href="https://crownmartbd.com/brands/vivo/" target="_blank" rel="noopener">Vivo</a>
+      <a href="https://crownmartbd.com/brands/oppo/" target="_blank" rel="noopener">Oppo</a>
+      <a href="https://crownmartbd.com/brands/realme/" target="_blank" rel="noopener">Realme</a>
+      <a href="https://crownmartbd.com/brands/honor/" target="_blank" rel="noopener">Honor</a>
+      <a href="https://crownmartbd.com/brands/infinix/" target="_blank" rel="noopener">Infinix</a>
+      <a href="https://crownmartbd.com/brands/tecno/" target="_blank" rel="noopener">Tecno</a>
+      <a href="https://crownmartbd.com/brands/poco/" target="_blank" rel="noopener">Poco</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Saved phones</h2>
+      <button id="save-current" type="button">Save current phone</button>
+    </div>
+    <p id="save-note" class="note">Open a phone page on crownmartbd.com, then save it here for later.</p>
+    <ul id="saved-list"></ul>
+  </section>
+
+  <footer>
+    <a href="https://crownmartbd.com/" target="_blank" rel="noopener">crownmartbd.com</a>
+    <span>Prices are for reference and may change.</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

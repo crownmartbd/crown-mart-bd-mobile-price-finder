@@ -1,0 +1,32 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "Crown Mart BD – Mobile Price Finder"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "description": "Search mobile prices and specs in Bangladesh, browse by budget or brand, compare phones, and save favourites from Crown Mart BD.",
+  "homepage_url": "https://crownmartbd.com/",
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "Crown Mart BD – Mobile Price Finder",
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "activeTab"
+  ],
+  "short_name": "Crown Mart BD",
+  "version": "1.0.0"
+}
